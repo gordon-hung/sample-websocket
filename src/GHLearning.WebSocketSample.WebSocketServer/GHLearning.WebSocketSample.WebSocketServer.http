@@ -1,6 +1,0 @@
-@GHLearning.WebSocketSample.WebSocketServer_HostAddress = http://localhost:5286
-
-GET {{GHLearning.WebSocketSample.WebSocketServer_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###

@@ -1,6 +1,6 @@
-# ghlearning-websocket-sample
+# sample-websocket
 
-[![.NET](https://github.com/gordon-hung/ghlearning-websocket-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-websocket-sample/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-websocket-sample) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-websocket-sample/graph/badge.svg?token=rqKiWySfaW)](https://codecov.io/github/gordon-hung/ghlearning-websocket-sample)
+[![.NET](https://github.com/gordon-hung/sample-websocket/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-websocket/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-websocket) [![codecov](https://codecov.io/github/gordon-hung/sample-websocket/graph/badge.svg?token=rqKiWySfaW)](https://codecov.io/github/gordon-hung/sample-websocket)
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -24,11 +24,11 @@ A WebSocket server built on ASP.NET Core's native WebSocket support. It keeps tr
 
 | Project | Responsibility |
 |---|---|
-| `GHLearning.WebSocketSample.Core` | `IUserConnection`, `IUserConnectionManager`, `IUserWebSocketService`, message models (`UserMessage`, risk and type) |
-| `GHLearning.WebSocketSample.Application` | MediatR handlers: login, send to user, send to all, force disconnect |
-| `GHLearning.WebSocketSample.Infrastructure` | Connection manager, receive handler, WebSocket service, token provider |
-| `GHLearning.WebSocketSample.SharedKernel` | `ITokenProvider` |
-| `GHLearning.WebSocketSample.WebSocketServer` | `UsersController`, `/ws` endpoint, `UserWebSocketMonitoringService` |
+| `SampleWebSocket.Core` | `IUserConnection`, `IUserConnectionManager`, `IUserWebSocketService`, message models (`UserMessage`, risk and type) |
+| `SampleWebSocket.Application` | MediatR handlers: login, send to user, send to all, force disconnect |
+| `SampleWebSocket.Infrastructure` | Connection manager, receive handler, WebSocket service, token provider |
+| `SampleWebSocket.SharedKernel` | `ITokenProvider` |
+| `SampleWebSocket.WebSocketServer` | `UsersController`, `/ws` endpoint, `UserWebSocketMonitoringService` |
 | `tests/*` | Application, infrastructure and WebSocket server tests (in-memory test server) |
 
 ## Configure the middleware
@@ -60,7 +60,7 @@ Prerequisite: [.NET 11 SDK](https://dotnet.microsoft.com/download).
 ```bash
 dotnet build
 dotnet test
-dotnet run --project src/GHLearning.WebSocketSample.WebSocketServer
+dotnet run --project src/SampleWebSocket.WebSocketServer
 ```
 
 ## For AI agents

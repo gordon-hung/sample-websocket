@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-websocket-sample**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **sample-websocket**.
 
 ## Read the README first
 
@@ -15,19 +15,19 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-websocket-sample`
-- Solution: `GHLearning.WebSocketSample.sln`
+- GitHub: `gordon-hung/sample-websocket`
+- Solution: `SampleWebSocket.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
-- Root namespace: `GHLearning.*`. Keep namespaces aligned with project and folder names.
+- Root namespace: `SampleWebSocket.*`. Keep namespaces aligned with project and folder names.
 - Projects:
-  - `src/GHLearning.WebSocketSample.Application/GHLearning.WebSocketSample.Application.csproj` (library/app)
-  - `src/GHLearning.WebSocketSample.Core/GHLearning.WebSocketSample.Core.csproj` (library/app)
-  - `src/GHLearning.WebSocketSample.Infrastructure/GHLearning.WebSocketSample.Infrastructure.csproj` (library/app)
-  - `src/GHLearning.WebSocketSample.SharedKernel/GHLearning.WebSocketSample.SharedKernel.csproj` (library/app)
-  - `src/GHLearning.WebSocketSample.WebSocketServer/GHLearning.WebSocketSample.WebSocketServer.csproj` (web)
-  - `tests/GHLearning.WebSocketSample.ApplicationTests/GHLearning.WebSocketSample.ApplicationTests.csproj` (tests)
-  - `tests/GHLearning.WebSocketSample.InfrastructureTests/GHLearning.WebSocketSample.InfrastructureTests.csproj` (tests)
-  - `tests/GHLearning.WebSocketSample.WebSocketServerTests/GHLearning.WebSocketSample.WebSocketServerTests.csproj` (tests)
+  - `src/SampleWebSocket.Application/SampleWebSocket.Application.csproj` (library/app)
+  - `src/SampleWebSocket.Core/SampleWebSocket.Core.csproj` (library/app)
+  - `src/SampleWebSocket.Infrastructure/SampleWebSocket.Infrastructure.csproj` (library/app)
+  - `src/SampleWebSocket.SharedKernel/SampleWebSocket.SharedKernel.csproj` (library/app)
+  - `src/SampleWebSocket.WebSocketServer/SampleWebSocket.WebSocketServer.csproj` (web)
+  - `tests/SampleWebSocket.ApplicationTests/SampleWebSocket.ApplicationTests.csproj` (tests)
+  - `tests/SampleWebSocket.InfrastructureTests/SampleWebSocket.InfrastructureTests.csproj` (tests)
+  - `tests/SampleWebSocket.WebSocketServerTests/SampleWebSocket.WebSocketServerTests.csproj` (tests)
 
 ## Build and test
 
