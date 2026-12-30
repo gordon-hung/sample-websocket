@@ -1,6 +1,6 @@
 # sample-websocket
 
-[![.NET](https://github.com/gordon-hung/sample-websocket/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-websocket/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-websocket) [![codecov](https://codecov.io/github/gordon-hung/sample-websocket/graph/badge.svg?token=rqKiWySfaW)](https://codecov.io/github/gordon-hung/sample-websocket)
+[![.NET](https://github.com/gordon-hung/sample-websocket/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-websocket/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-websocket) [![codecov](https://codecov.io/github/gordon-hung/sample-websocket/graph/badge.svg?token=rqKiWySfaW)](https://codecov.io/github/gordon-hung/sample-websocket)
 
 **English** | [繁體中文](README.zh-TW.md)
 
