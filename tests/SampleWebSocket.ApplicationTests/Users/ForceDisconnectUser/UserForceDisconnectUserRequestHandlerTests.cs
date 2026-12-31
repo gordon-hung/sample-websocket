@@ -19,7 +19,7 @@ public class UserForceDisconnectUserRequestHandlerTests
 			fakeUserWebSocketService);
 
 		// Act
-		await handler.Handle(request, CancellationToken.None).ConfigureAwait(false);
+		await handler.Handle(request, CancellationToken.None);
 
 		// Assert
 		_ = fakeUserWebSocketService

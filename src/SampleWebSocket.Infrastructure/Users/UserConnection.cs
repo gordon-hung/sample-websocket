@@ -36,7 +36,7 @@ public class UserConnection(string userId) : IUserConnection
 			catch (Exception ex)
 			{
 				// 異常處理
-				Console.Error.WriteLine($"移除連線時發生錯誤: {ex.Message}");
+				await Console.Error.WriteLineAsync($"移除連線時發生錯誤: {ex.Message}").ConfigureAwait(false);
 			}
 			finally
 			{
@@ -60,7 +60,7 @@ public class UserConnection(string userId) : IUserConnection
 			}
 			catch (Exception ex)
 			{
-				Console.Error.WriteLine($"發送訊息時發生錯誤: {ex.Message}");
+				await Console.Error.WriteLineAsync($"發送訊息時發生錯誤: {ex.Message}").ConfigureAwait(false);
 			}
 		}
 	}

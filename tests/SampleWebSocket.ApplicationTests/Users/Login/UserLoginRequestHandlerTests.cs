@@ -26,7 +26,7 @@ public class UserLoginRequestHandlerTests
 			.Returns(token);
 
 		// Act
-		var actual = await handler.Handle(request, CancellationToken.None).ConfigureAwait(false);
+		var actual = await handler.Handle(request, CancellationToken.None);
 
 		// Assert
 		Assert.NotNull(actual);
