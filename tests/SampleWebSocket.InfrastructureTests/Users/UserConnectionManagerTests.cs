@@ -63,6 +63,22 @@ public class UserConnectionManagerTests
 	}
 
 	[Fact]
+	public async Task HandleWebSocketConnectionAsync_ShouldStopReceiving_WhenRequestIsAborted()
+	{
+		using var aborted = new CancellationTokenSource();
+		var context = Substitute.For<HttpContext>();
+		context.WebSockets.IsWebSocketRequest.Returns(true);
+		context.Request.Query["token"].Returns(new StringValues("goodtoken"));
+		context.RequestAborted.Returns(aborted.Token);
+		_tokenProvider.ValidateToken("goodtoken").Returns("user1");
+
+		await _manager.HandleWebSocketConnectionAsync(context);
+
+		await _userReceiveMessagesHandler.Received(1).ReceiveMessagesAsync(
+			"user1", Arg.Any<Guid>(), Arg.Any<System.Net.WebSockets.WebSocket>(), aborted.Token);
+	}
+
+	[Fact]
 	public async Task SendMessageToAllAsync_ShouldSendToAllConnections()
 	{
 		var userConnection = Substitute.For<IUserConnection>();

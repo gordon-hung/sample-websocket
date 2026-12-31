@@ -50,7 +50,7 @@ public class UserConnectionManager(
 
 		logger.LogInformation("用戶 {userId} 連線，WebSocket ID: {webSocketId}", userId, webSocketId);
 
-		await receiveMessagesHandler.ReceiveMessagesAsync(userId, webSocketId, webSocket).ConfigureAwait(false);
+		await receiveMessagesHandler.ReceiveMessagesAsync(userId, webSocketId, webSocket, context.RequestAborted).ConfigureAwait(false);
 	}
 
 	public async Task SendMessageToAllAsync(UserMessageRisk risk, string message, CancellationToken cancellationToken = default)
