@@ -62,7 +62,7 @@ public class UserReceiveMessagesHandlerTests
 			.Returns(ci =>
 			{
 				var segment = ci.Arg<ArraySegment<byte>>();
-				buffer.CopyTo(segment.Array, 0);
+				buffer.CopyTo(segment.AsSpan());
 				return Task.FromResult(new WebSocketReceiveResult(buffer.Length, WebSocketMessageType.Close, true));
 			});
 

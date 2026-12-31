@@ -5,7 +5,6 @@ using SampleWebSocket.Infrastructure.Users;
 using SampleWebSocket.SharedKernel.Abstractions.Authentication;
 using Microsoft.AspNetCore.Http;
 using Microsoft.Extensions.Logging;
-using Microsoft.Extensions.Logging.Abstractions;
 using Microsoft.Extensions.Primitives;
 using NSubstitute;
 
@@ -13,7 +12,7 @@ namespace SampleWebSocket.InfrastructureTests.Users;
 
 public class UserConnectionManagerTests
 {
-	private readonly ILogger<UserConnectionManager> _logger = NullLogger<UserConnectionManager>.Instance;
+	private readonly ILogger<UserConnectionManager> _logger = Substitute.For<ILogger<UserConnectionManager>>();
 	private readonly ITokenProvider _tokenProvider = Substitute.For<ITokenProvider>();
 	private readonly IUserReceiveMessagesHandler _userReceiveMessagesHandler = Substitute.For<IUserReceiveMessagesHandler>();
 	private readonly TimeProvider _timeProvider = Substitute.For<TimeProvider>();
@@ -120,6 +119,8 @@ public class UserConnectionManagerTests
 	public async Task ForceDisconnectUserAsync_ShouldLogWarning_WhenUserNotFound()
 	{
 		await _manager.ForceDisconnectUserAsync("notfound");
+
+		AssertWarningIsLogged("notfound");
 	}
 
 	[Fact]
@@ -145,6 +146,15 @@ public class UserConnectionManagerTests
 	public async Task SendMessageToUserAsync_ShouldLogWarning_WhenUserNotFound()
 	{
 		await _manager.SendMessageToUserAsync("notfound", UserMessageRisk.Low, "msg");
+
+		AssertWarningIsLogged("notfound");
+	}
+
+	private void AssertWarningIsLogged(string userId)
+	{
+		var arguments = Assert.Single(_logger.ReceivedCalls(), x => x.GetMethodInfo().Name == nameof(ILogger.Log)).GetArguments();
+		Assert.Equal(LogLevel.Warning, arguments[0]);
+		Assert.Contains(userId, arguments[2]!.ToString());
 	}
 
 	[Fact]
