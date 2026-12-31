@@ -140,4 +140,4 @@ app.Map("/ws", context =>
 app.MapMetrics();
 app.UseHttpMetrics();
 
-app.Run();
+await app.RunAsync().ConfigureAwait(false);
