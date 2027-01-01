@@ -1,6 +1,6 @@
 # sample-websocket
 
-[![.NET](https://github.com/gordon-hung/sample-websocket/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-websocket/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-websocket) [![codecov](https://codecov.io/github/gordon-hung/sample-websocket/graph/badge.svg?token=rqKiWySfaW)](https://codecov.io/github/gordon-hung/sample-websocket) [![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=gordon-hung_sample-websocket&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=gordon-hung_sample-websocket)
+[![.NET](https://github.com/gordon-hung/sample-websocket/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-websocket/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-websocket) [![codecov](https://codecov.io/github/gordon-hung/sample-websocket/graph/badge.svg?token=rqKiWySfaW)](https://codecov.io/github/gordon-hung/sample-websocket) [![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=gordon-hung_sample-websocket&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=gordon-hung_sample-websocket) [![OSV-Scanner](https://github.com/gordon-hung/sample-websocket/actions/workflows/osv-scanner.yml/badge.svg)](https://github.com/gordon-hung/sample-websocket/actions/workflows/osv-scanner.yml)
 
 [English](README.md) | **繁體中文**
 
